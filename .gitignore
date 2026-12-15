@@ -30,3 +30,8 @@ desktop.ini
 # Local scratch (raw client photos, temp scripts)
 .claude-tmp/
 **/.wrangler/
+
+# Worker development
+.dev.vars*
+.wrangler/
+worker-configuration.d.ts

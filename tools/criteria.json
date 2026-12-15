@@ -1,0 +1,41 @@
+{
+  "financial": [
+    [
+      "Transaction value",
+      "$1M – $3M"
+    ],
+    [
+      "Annual revenue",
+      "$1.5M – $10M"
+    ],
+    [
+      "Seller’s discretionary earnings",
+      "$400K – $900K"
+    ],
+    [
+      "Adjusted EBITDA",
+      "$300K – $750K"
+    ]
+  ],
+  "markets": [
+    "Greater Richmond",
+    "Central Virginia",
+    "Hampton Roads",
+    "Other Virginia markets",
+    "Select Mid-Atlantic opportunities"
+  ],
+  "industries": [
+    "Commercial and residential services",
+    "Facility maintenance",
+    "Pest control",
+    "Commercial cleaning",
+    "Landscaping and grounds maintenance",
+    "Fire protection and inspection",
+    "Specialty contracting",
+    "Industrial services",
+    "Equipment maintenance and repair",
+    "Business-to-business services",
+    "Property-related services",
+    "Niche distribution and manufacturing"
+  ]
+}
